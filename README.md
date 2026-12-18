@@ -1,2 +1,2 @@
-Игра paddle на python с использованием библиотеки Pygame
+Paddle game for Windows, written in Python using Pygame
 
